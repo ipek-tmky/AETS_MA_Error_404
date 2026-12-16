@@ -32,5 +32,24 @@ Um das Kontextfenster des Agenten nicht durch das vollständige Einlesen großer
 
 > **Beispiel (Output):** *„Die Stakeholder-Anforderungsdefinition dient als Eingabe für die Systemanforderungsanalyse (Quelle: `docs/reference/vorlesung/vorlesung_syseng-grundlagen.pdf`, S. 42, Abschnitt 4.3) – bzw. falls noch keine Quelle vorliegt: [Annahme / Modellwissen nach ISO/IEC/IEEE 15288]."*
 
+---
+
+## 5. Vorliegende AETS-Unterlagen
+
+Die folgenden PDF-Originale liegen lokal unter `docs/reference/` und werden gemäß
+`.gitignore` nicht versioniert. Die Markdown-Übersichten sind Navigationshilfen und
+ersetzen die Originalquelle nicht:
+
+| Lokale Quelle | Verwendung | Index |
+|---|---|---|
+| `AETS_Modularbeit-Vorgaben.pdf` | Aufgabenstellung, Funktionsumfang und Abgabevorgaben; besonders S. 2–3 | Kein Index nötig (3 Seiten) |
+| `AETS_Skript.pdf` | Methoden und Fachinhalte der Vorlesung | [aets-skript-index.md](aets-skript-index.md) |
+| `AETS_VLSlides.pdf` | Vorlesungs- und Laborkursfolien | [aets-vl-slides-index.md](aets-vl-slides-index.md) |
+
+Eine lokale Team-Projektkontextnotiz dokumentiert zusätzliche Entscheidungen und offene
+Punkte. Sie ist nicht Bestandteil dieses PRs, keine Primärquelle und darf nicht als
+Wortlaut der offiziellen Aufgabenstellung zitiert werden. Vor einer späteren
+Veröffentlichung sind Inhalt und Teilbarkeit im Team zu prüfen.
+
 
 

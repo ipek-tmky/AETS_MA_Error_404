@@ -3,14 +3,39 @@
 ## Projekt
 
 - **Kurs-Kontext:** Hochschule München (HM), Master Systems Engineering, 1. Semester –
-  Labkurs *GenAI x Systems Engineering*.
+  Modularbeit *Analyse, Entwurf und Test von Systemen (AETS)*, WiSe 2026/27. Das
+  Repository heißt *Error_404*.
+- **System of Interest (SOI):** Raspberry-Pi-basiertes Job-Update-System (RPi-JUS) für
+  eine fiktive private NutzerIn. Es verwaltet ein Suchprofil, überwacht den Stellenfeed
+  der Bundesagentur für Arbeit, bewertet und sortiert Stellenangebote mit einem LLM,
+  versendet Benachrichtigungen und berücksichtigt positives Feedback per Antwort-E-Mail.
+  Eine LED zeigt den Systemstatus; ein Button löst einen manuellen Suchlauf aus.
+- **Auftraggeber und Stakeholder:** Auftraggeber laut Aufgabenblatt; primäre NutzerIn ist
+  die im Aufgabenszenario fiktive private NutzerIn. Rollen und projektspezifische
+  Entscheidungen sind im Team-Projektkontext festzuhalten; nur abgestimmte und teilbare
+  Inhalte werden versioniert.
+- **Projektschwerpunkt:** Temperaturabhängige Kühlung des im Dauerbetrieb eingesetzten
+  Systems durch einen Lüfter. Details zur Hardware und Ansteuerung sind noch offen.
 - **Methodik:** KI-gestütztes Systems Engineering mit durchgängiger Rückverfolgbarkeit
   (Traceability) von den Anforderungen (`docs/requirements/`) über die Architektur
   (`docs/architecture/`) bis zu Code und Tests (`src/`, `tests/`), gestützt auf
   belastbare Quellen (`docs/reference/`).
-- **Eigenes Projekt (von den Studierenden auszufüllen):**
-  - **Zweck / System:** <!-- TODO (Studierende): Welches System entwickelt ihr in diesem Repo und welches Problem löst es? -->
-  - **Zielgruppe / Stakeholder:** <!-- TODO (Studierende): Wer nutzt das System bzw. die Ergebnisse? -->
+- **Projektstand:** Die ersten Anwendungsfälle und Systemanforderungen sind Entwürfe aus
+  der Aufgabenstellung. Vor einer Baseline müssen offene Annahmen mit der fiktiven
+  NutzerIn abgestimmt, dokumentiert und die Anforderungen prüfbar verfeinert werden.
+
+## AETS-ModA-Arbeitsweise
+
+- Für jede verwendete Methode dokumentieren: **Warum** wurde sie gewählt, **welches
+  Ergebnis** entstand und **wie** dieses Ergebnis in den nächsten Arbeitsschritt eingeht.
+  Der rote Faden von Stakeholder-Bedarf über Anforderungen und Architektur bis zu
+  Verifikation und Validierung muss nachvollziehbar bleiben.
+- Annahmen zur Ausgestaltung des Szenarios werden mit der fiktiven NutzerIn abgestimmt
+  und in einem Annahmenprotokoll festgehalten. Unbestätigte Annahmen klar kennzeichnen.
+- Methoden dem Problem und seiner Unsicherheit entsprechend auswählen. Nicht die Anzahl
+  technischer Funktionen, sondern das methodisch begründete Vorgehen steht im Mittelpunkt.
+- Den Einsatz generativer KI im Entwicklungsprozess und in der wissenschaftlichen
+  Dokumentation nachvollziehbar machen.
 
 ## Rolle des Agenten
 
@@ -90,6 +115,18 @@ Inhalte daraus nutzt oder dort Dateien anlegst, änderst oder löschst.
 - Python nur über uv: Befehle mit `uv run …`, Pakete mit `uv add` – nie `pip install`.
 - Nach Code-Änderungen `uv run pytest` und `uv run ruff check .` ausführen.
 - Für Python-Dateien zusätzlich `.agents/rules/python.instructions.md` beachten.
+- Für jede Aufgabe die einschlägigen Systems-Engineering-Standards und deren
+  Geltungsbereich ermitteln. Normen mit genauer Bezeichnung, Ausgabe/Jahr und Fundstelle
+  belegen; Kursunterlagen ersetzen nicht den Normtext. Keine pauschale Normkonformität
+  behaupten, wenn sie nicht nachgewiesen wurde. Das Vorlesungsskript verweist auf
+  ISO/IEC 15288:2015; vor einer Konformitätsaussage die anzuwendende Ausgabe prüfen.
+- Anforderungen, Architekturentscheidungen, Umsetzung und Verifikations-/Validierungs-
+  nachweise durch IDs und Verweise rückverfolgbar halten. Verifikation prüft die
+  Übereinstimmung mit festgelegten Anforderungen; Validierung prüft, ob das System den
+  Bedarf der NutzerIn erfüllt.
+- Für die wissenschaftliche Arbeit die Vorgaben der Modularbeit beachten: gute
+  wissenschaftliche Praxis gemäß DFG-Vorgaben und IEEE-Conference-Proceedings-Format
+  (siehe `docs/reference/AETS_Modularbeit-Vorgaben.pdf`, S. 2).
 - Keine bestehenden Dateien, Anforderungen oder Quellen ohne Rückfrage löschen.
 
 ## KI-Konfiguration (`.agents/`)
