@@ -1,7 +1,7 @@
 """Einfacher Test, der prüft, ob das Paket importiert werden kann."""
 
-import genai_x_syseng
+import modularbeit_error_404
 
 
-def test_paket_importierbar():
-    assert genai_x_syseng is not None
+def test_paket_importierbar() -> None:
+    assert modularbeit_error_404 is not None

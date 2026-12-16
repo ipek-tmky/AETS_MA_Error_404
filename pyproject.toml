@@ -1,7 +1,7 @@
 [project]
-name = "genai-x-syseng"
+name = "Modularbeit_Error_404"
 version = "0.1.0"
-description = "Add your description here"
+description = "Raspberry-Pi-basiertes Job-Update-System (AETS-Modularbeit)"
 readme = "README.md"
 authors = [
     { name = "Nikolaj", email = "274908416+AIDED4SYS@users.noreply.github.com" }
@@ -10,7 +10,7 @@ requires-python = ">=3.12"
 dependencies = []
 
 [project.scripts]
-genai-x-syseng = "genai_x_syseng:main"
+modularbeit-error-404 = "modularbeit_error_404:main"
 
 [build-system]
 requires = ["uv_build>=0.11.17,<0.12.0"]

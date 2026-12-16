@@ -1,6 +1,50 @@
-# GenAi x SysEng
+# RPi-JUS – Raspberry-Pi-basiertes Job-Update-System
 
-<!-- TODO: Kurze Beschreibung – worum geht es in diesem Projekt? -->
+Dieses Repository begleitet die Modularbeit **Analyse, Entwurf und Test von Systemen
+(AETS)** im Wintersemester 2026/27. Entwickelt und dokumentiert wird ein Raspberry-
+Pi-basiertes Job-Update-System (RPi-JUS) für eine fiktive private NutzerIn.
+
+Im Mittelpunkt steht das methodisch begründete Vorgehen: Für jede Methode wird
+festgehalten, warum sie gewählt wurde, welches Ergebnis sie liefert und wie dieses den
+nächsten Arbeitsschritt unterstützt. Anforderungen, Architektur, Umsetzung und
+Verifikation/Validierung sollen durchgängig rückverfolgbar sein. Der Umfang der
+technischen Funktionen ist weniger wichtig als ein nachvollziehbarer roter Faden.
+
+## Systemumfang
+
+Laut Aufgabenstellung soll das System:
+
+- ein persönliches Suchprofil mit E-Mail-Adresse, angestrebtem Rollentitel, Arbeitsort
+  und Suchradius verwalten,
+- den Stellenfeed der Bundesagentur für Arbeit in konfigurierbaren Intervallen über eine
+  API auf neue, potenziell passende Stellen prüfen,
+- Stellenangebote vor der Benachrichtigung mithilfe eines LLM bewerten und nach Passung
+  sortieren,
+- positive Rückmeldungen zu Stellen-IDs aus Antwort-E-Mails dauerhaft erfassen und bei
+  späteren Bewertungen berücksichtigen,
+- auf einem Raspberry Pi betrieben werden, den Status über eine LED anzeigen und einen
+  manuellen Suchlauf per Button ermöglichen.
+
+Der projektspezifische Schwerpunkt ist eine temperaturabhängige Lüfterkühlung für den
+Dauerbetrieb. Details zu Hardware, Schnittstellen und messbaren Qualitätszielen sind
+noch zu klären; sie sind als offene Punkte in der Anforderungs- und Architektur-
+dokumentation gekennzeichnet.
+
+Die ersten Entwürfe stehen in [docs/requirements/](docs/requirements/) und
+[docs/architecture/](docs/architecture/). Projektbezogene Eckdaten und offene
+Entscheidungen aus der Teamarbeit müssen vor einer Freigabe abgestimmt und dokumentiert
+werden. Die Original-PDFs der Kursunterlagen bleiben lokal und werden nicht versioniert;
+ihre Seitenübersichten stehen unter [docs/reference/](docs/reference/).
+
+## Abgabe der Modularbeit
+
+Laut `AETS_Modularbeit-Vorgaben.pdf` (S. 2) umfasst die Gruppenabgabe eine
+wissenschaftliche Arbeit als PDF
+(Deutsch oder Englisch, IEEE-Conference-Proceedings-Format, höchstens zehn Seiten und
+10 MB), den erzeugten Softwarecode als ZIP-Datei und ein Foto des im Raum E 101
+hinterlegten Systems. Abgabefrist ist der **1. Februar 2027, 23:59 Uhr**. Gute
+wissenschaftliche Praxis nach den DFG-Vorgaben ist einzuhalten. Maßgeblich sind die
+vollständigen Anforderungen im lokalen Aufgabenblatt.
 
 ## Einrichtung & Onboarding
 
@@ -24,11 +68,13 @@ sowie die Übersicht zum Zusammenspiel der Harnesses unter
 
 ## Projektstruktur
 
-| Ordner                | Inhalt                          |
-|-----------------------|---------------------------------|
-| `src/genai_x_syseng/` | Quellcode                       |
-| `tests/`              | Tests (pytest)                  |
-| `docs/`               | Dokumentation                   |
+| Ordner / Datei                     | Inhalt |
+|------------------------------------|--------|
+| `docs/requirements/`               | Anwendungsfälle und abgeleitete Systemanforderungen |
+| `docs/architecture/`               | Systemkontext und Architekturentscheidungen |
+| `docs/reference/`                  | Kursunterlagen, Quellenregeln und Projektkontext |
+| `src/modularbeit_error_404/`       | Python-Paketgerüst für die Modularbeit |
+| `tests/`                           | Automatisierte Tests (pytest) |
 
 ## Konfiguration
 
