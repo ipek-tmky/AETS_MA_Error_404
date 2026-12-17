@@ -73,6 +73,8 @@ sowie die Übersicht zum Zusammenspiel der Harnesses unter
 | `docs/requirements/`               | Anwendungsfälle und abgeleitete Systemanforderungen |
 | `docs/architecture/`               | Systemkontext und Architekturentscheidungen |
 | `docs/reference/`                  | Kursunterlagen, Quellenregeln und Projektkontext |
+| `docs/ma_documents/`               | Übergreifende Arbeitsunterlagen zur Modularbeit |
+| `.modularbeit/`                    | Teamfreigegebene finale Abgabedateien |
 | `src/modularbeit_error_404/`       | Python-Paketgerüst für die Modularbeit |
 | `tests/`                           | Automatisierte Tests (pytest) |
 
